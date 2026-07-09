@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    max-width: 1300px;
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;  
+    /* background-color: aqua; */
+}
+.banner img{
+    width: 1200px;
+}
+.new-year-discount{
+    text-align: center;
+}
+
+.new-year-discount h1{
+    margin: 0 15px;
+    color: red;
+    font-size: 70px;
+}
+
+.new-year-discount p{
+    margin: 20px;
+    color: red;
+    font-size: 17px;
+}
+.new-year-discount h2{
+    margin: 10px;
+    font-size: 35px;
+}
+
+
+.new-year-discount img{
+    height: 450px;
+    margin: 15px 0;
+}
+
+.event-time{
+    text-align: center;
+    width: 1200px;
+    height: 300px;
+    background: linear-gradient(
+    to bottom,
+    #fff2f2 50%,
+    #ffffff 70%,
+    #ffffff 100%
+    
+    
+);
+    
+}
+
+.event-time p .red{
+    color: red;
+}
+
+.event-time p{
+    font-weight: bold;
+    font-size: 20px;
+    margin: 15px;
+
+    
+}
+.event-time .place{
+    margin-top: 100px;
+}
+
+.event-time button{
+    background-color: red;
+    color: white;
+    height: 30px;
+    width: 80px;
+    border-radius: 5px;
+    font-size: small;
+}
+.event-time{
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.best-offer{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.best-offer .left-div{
+    margin-top: 80px;
+}
+
+.best-offer .left-div h4{
+    color: red;
+}
+
+.best-offer .left-div p{
+
+    color: rgb(96, 95, 95);
+}
+
+.best-offer .right-div{
+    margin-top: 80px;
+}
+
+.best-offer .right-div h1{
+    color: red;
+}
+.best-offer .right-div p{
+    color: rgb(101, 101, 101);
+}
+.best-offer .right-div .pic{
+    text-align: center;
+}
+
